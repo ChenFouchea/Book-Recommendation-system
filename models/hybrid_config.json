@@ -1,0 +1,36 @@
+{
+  "method": "hybrid: alpha * z(content TF-IDF cosine) + (1 - alpha) * z(item-item CF cosine)",
+  "alpha": 0.6,
+  "test_results": {
+    "Content (TF-IDF)": {
+      "Hit Rate@10": 0.1165,
+      "MRR": 0.0557,
+      "Median rank": 553.5,
+      "vs content": 0.0
+    },
+    "Item-item CF": {
+      "Hit Rate@10": 0.1145,
+      "MRR": 0.0601,
+      "Median rank": 1769.0,
+      "vs content": -0.0172
+    },
+    "SVD": {
+      "Hit Rate@10": 0.0555,
+      "MRR": 0.0271,
+      "Median rank": 3685.0,
+      "vs content": -0.5236
+    },
+    "Hybrid content+CF (alpha=0.6)": {
+      "Hit Rate@10": 0.1365,
+      "MRR": 0.0715,
+      "Median rank": 581.0,
+      "vs content": 0.1717
+    },
+    "Hybrid +SVD (0.5, 0.4, 0.1)": {
+      "Hit Rate@10": 0.136,
+      "MRR": 0.0699,
+      "Median rank": 606.0,
+      "vs content": 0.1674
+    }
+  }
+}
