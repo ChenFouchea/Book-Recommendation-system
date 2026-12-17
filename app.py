@@ -8,9 +8,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT / "src"))
-
 import importlib  # noqa: E402
-
 import streamlit as st  # noqa: E402
 
 
